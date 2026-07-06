@@ -44,8 +44,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: https://www.frontendmentor.io/solutions/your-solution
-- Live Site URL: https://your-live-site-url.com
+- Solution URL: https://www.frontendmentor.io/solutions/responsive-newsletter-sign-up-page-using-htmlcssjs-TwAgD3b67u
+- Live Site URL: https://zvko-3dg3.github.io/newsletter-sign-up-with-success-message-main/
 
 ---
 
